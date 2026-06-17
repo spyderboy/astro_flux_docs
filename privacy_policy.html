@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Astro Flux — Privacy Policy</title>
+  <style>
+    :root {
+      --bg:      #050510;
+      --surface: #0a0a20;
+      --cyan:    #00ffff;
+      --text:    rgba(255,255,255,0.85);
+      --muted:   rgba(255,255,255,0.50);
+      --border:  rgba(0,255,255,0.12);
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { font-size: 16px; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.75;
+      padding: 0 1rem 4rem;
+    }
+    header {
+      text-align: center;
+      padding: 3rem 0 2rem;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 2.5rem;
+    }
+    header h1 {
+      font-size: 1.1rem;
+      letter-spacing: 0.5rem;
+      color: var(--cyan);
+      text-shadow: 0 0 20px rgba(0,255,255,0.4);
+      margin-bottom: 0.4rem;
+    }
+    header p { color: var(--muted); font-size: 0.85rem; letter-spacing: 0.1rem; }
+    main { max-width: 680px; margin: 0 auto; }
+    section { margin-bottom: 2.2rem; }
+    h2 {
+      font-size: 0.75rem;
+      letter-spacing: 0.3rem;
+      color: var(--cyan);
+      text-transform: uppercase;
+      margin-bottom: 0.8rem;
+      opacity: 0.8;
+    }
+    p { margin-bottom: 0.9rem; }
+    ul {
+      list-style: none;
+      padding-left: 0;
+      margin-bottom: 0.9rem;
+    }
+    ul li::before { content: "✦  "; color: var(--cyan); opacity: 0.6; }
+    a { color: var(--cyan); text-decoration: none; opacity: 0.8; }
+    a:hover { opacity: 1; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem 1.5rem;
+      margin-top: 0.5rem;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.8rem;
+      margin-top: 3rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>ASTRO FLUX</h1>
+    <p>PRIVACY POLICY</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Overview</h2>
+      <p>
+        Astro Flux does not collect, store, or transmit any personal information.
+        We built a game, not an advertising platform. Your data stays on your device.
+      </p>
+      <p>
+        <strong>Effective date:</strong> June 2026 &nbsp;·&nbsp;
+        <strong>Last updated:</strong> June 2026
+      </p>
+    </section>
+
+    <section>
+      <h2>What We Collect</h2>
+      <div class="card">
+        <p><strong>Nothing we store on our servers.</strong></p>
+        <p>
+          Game progress — completed levels and your Pro unlock status — is saved
+          locally on your device using your operating system's standard storage.
+          It never leaves your device through our systems.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2>In-App Purchase</h2>
+      <p>
+        The optional "Unlock Full Game" purchase ($4.99, one-time) is processed
+        entirely by Apple (App Store) or Google (Google Play). We never see your
+        payment details.
+      </p>
+      <p>
+        We use <strong>RevenueCat</strong> to verify whether a purchase has been
+        completed. RevenueCat receives an anonymous, randomly generated identifier
+        — no name, email, or device information is shared. You can read RevenueCat's
+        privacy policy at
+        <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">revenuecat.com/privacy</a>.
+      </p>
+    </section>
+
+    <section>
+      <h2>Crash Reporting</h2>
+      <p>
+        We use <strong>Firebase Crashlytics</strong> (Google) to receive anonymous
+        crash reports. These reports contain stack traces and device model / OS
+        version — no personal identifiers. Crash reporting helps us fix bugs faster.
+      </p>
+      <p>
+        Firebase's privacy policy:
+        <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a>
+      </p>
+    </section>
+
+    <section>
+      <h2>Third-Party Services Summary</h2>
+      <ul>
+        <li>Apple / Google — payment processing for in-app purchases</li>
+        <li>RevenueCat — purchase entitlement verification (anonymous)</li>
+        <li>Firebase Crashlytics (Google) — anonymous crash reporting</li>
+      </ul>
+      <p>We use no advertising SDKs, analytics SDKs, or tracking pixels.</p>
+    </section>
+
+    <section>
+      <h2>Children</h2>
+      <p>
+        Astro Flux does not knowingly collect information from children under 13.
+        Because we collect no personal information at all, the game is safe for
+        players of all ages.
+      </p>
+    </section>
+
+    <section>
+      <h2>Changes to This Policy</h2>
+      <p>
+        If we ever change this policy in a meaningful way, we will update the
+        effective date above and, where required, notify users through the app.
+      </p>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <p>
+        Questions or concerns? Email us at
+        <a href="mailto:privacy@astroflux.app">privacy@astroflux.app</a>
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 Astro Flux &nbsp;·&nbsp;
+    <a href="mailto:privacy@astroflux.app">privacy@astroflux.app</a>
+  </footer>
+</body>
+</html>
